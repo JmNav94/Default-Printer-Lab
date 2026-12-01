@@ -28,23 +28,16 @@ Select "Let Windows manage my default printer" to OFF :  <br/>
 <img src="https://i.imgur.com/BxNPBQ4.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Create Demo Account in Users section: <br/>
-<img src="https://i.imgur.com/lsXskKt.png)" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Confirm switch is off: <br/>
+<img src="https://i.imgur.com/e8OP46l.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Create Password for Demo Account:  <br/>
-<img src="https://i.imgur.com/fx7B6zu.png)" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Set Printer C5540 as default printer for Natalia:  <br/>
+<img src="https://i.imgur.com/6GVxeY1.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Log onto Demo account on Connected Device:  <br/>
-<img src="https://i.imgur.com/ANQ5KEp.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Confirm on listed printers that Printer C5540 is listed as Default:  <br/>
+<img src="https://i.imgur.com/szNaUPF.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Verify connection to Domain through System settings > About > System Properties:  <br/>
-<img src="https://i.imgur.com/7IJninD.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-2. Create Local User: Right click Start button to access Computer Management:  <br/>
-<img src="https://i.imgur.com/vOZqBJ1.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
+
