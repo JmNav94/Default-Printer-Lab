@@ -21,7 +21,7 @@ Project consists of practicing an IT scenario where users are complaining of the
 
 <p align="center">
 Search Settings-Bluetooth & Devices-Printers & Scanners: <br/>
-<img src="https://imgur.com/a/DH3pvq6" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/MyLyso4.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Select Active Directory Users and Computers in Tools Menu to view connected Devices:  <br/>
