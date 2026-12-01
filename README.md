@@ -24,8 +24,8 @@ Search Settings-Bluetooth & Devices-Printers & Scanners: <br/>
 <img src="https://i.imgur.com/MyLyso4.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Select Active Directory Users and Computers in Tools Menu to view connected Devices:  <br/>
-<img src="https://i.imgur.com/b83pRc8.png)" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Select "Let Windows manage my default printer" to OFF :  <br/>
+<img src="https://i.imgur.com/BxNPBQ4.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Create Demo Account in Users section: <br/>
